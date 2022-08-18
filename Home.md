@@ -46,3 +46,5 @@ docker-compose up -d
 ```
 
 Agora basta executar o projeto acessando: `http://localhost:8080/swagger-ui.html` assim você poderá acessar o `swagger` que irá informar todos os `endpoints` disponíveis dentro da aplicação 🚀
+
+<img width="1440" alt="Captura de Tela 2022-08-18 às 19 40 02" src="https://user-images.githubusercontent.com/6674232/185507530-ebe645b0-26c5-49a2-bbb3-e2423a078572.png">
