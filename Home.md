@@ -45,4 +45,4 @@ Agora para levantar o banco basta utilizar o docker-compose
 docker-compose up -d
 ```
 
-Agora basta executar o projeto acessando: `http://localhost:8080` 🚀 
+Agora basta executar o projeto acessando: `http://localhost:8080/swagger-ui.html` assim você poderá acessar o `swagger` que irá informar todos os `endpoints` disponíveis dentro da aplicação 🚀
